@@ -79,3 +79,4 @@ plt.legend()
 plt.tight_layout()
 plt.savefig("MOSFET_SPICE3.png", dpi=300)
 plt.show()
+
