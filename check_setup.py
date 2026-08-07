@@ -10,6 +10,7 @@ print("matplotlib:", matplotlib. __version__ )
 # a one-line smoke test of the plotting back-end
 plt.plot([0, 1, 2, 4, 6 ], [0, 1, 4, 9 , 36], marker="o")
 print("Setup check complete")
+print("25EC01041")
 plt.title("If you can see this window, the setup works")
 plt.xlabel("x"); plt.ylabel("x squared")
 plt.grid(True)
