@@ -47,7 +47,7 @@ plt.ylabel("ID (mA)")
 plt.grid(True)
 plt.legend()
 plt.tight_layout()
-plt.savefig("MOSFET_SPICE1.png", dpi=300)
+plt.savefig("MOSFET_SPICE1.png", dpi=350)
 plt.show()
 
 
@@ -77,6 +77,6 @@ plt.ylabel("ID (mA)")
 plt.grid(True)
 plt.legend()
 plt.tight_layout()
-plt.savefig("MOSFET_SPICE3.png", dpi=300)
+plt.savefig("MOSFET_SPICE3.png", dpi=350)
 plt.show()
 
