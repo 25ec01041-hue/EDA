@@ -11,8 +11,10 @@ print("matplotlib:", matplotlib. __version__ )
 plt.plot([0, 1, 2, 4, 6 ], [0, 1, 4, 9 , 36], marker="o")
 print("Setup check complete")
 print("25EC01041")
+print("Date of birth - 26/01/2008")
 HEAD
 print("setup check - main branch")
+
 
 print("setup check - main")
 conflict-branch
