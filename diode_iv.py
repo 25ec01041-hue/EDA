@@ -15,7 +15,7 @@ for n in n_values:
 plt.title("Shockley Diode IV characteristic")
 plt.xlabel(r'Voltage $Vd$ (V)', fontsize=12, labelpad=10)
 plt.ylabel(r'Current $Id$ ', fontsize=12, labelpad=10)
-# plt.yscale('log')
+plt.yscale('log')
 plt.legend(title="Ideality Factor", fontsize=10, loc='upper left')
 plt.savefig("Shockley_DiodeIV.png", dpi=350, bbox_inches='tight')
 plt.grid(True , linestyle='--', alpha=0.6)
