@@ -11,7 +11,9 @@ n_values = [1, 1.5, 2]
 for n in n_values:
     Id = Is*( np.exp(np.array(Vd) / (n * Vt)) - 1 )
     plt.plot(Vd, Id, label=f"n = {n}")
-    print(f"n = {n}, Id = {Id}")
+    Data_n = {'Vd': Vd, 'Id': Id}
+    print(f"Data for n ={Data_n}:")
+    
 
 plt.title("Shockley Diode IV characteristic")
 plt.xlabel(r'Voltage $Vd$ (V)', fontsize=12, labelpad=10)
