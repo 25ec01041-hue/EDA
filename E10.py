@@ -18,11 +18,11 @@ m, c = np.polyfit(vgs, sqrt_id, 1)
 vth = -c / m  
 print("Estimated Threshold Voltage (Vth) = {vth:.3f} V")  # Plot 
 plt.figure(figsize=(8,6))  
-plt.plot(vgs, sqrt_id, 'o-', label='√ID') 
+plt.plot(vgs, id_, 'o-', label='ID') 
 plt.plot(vgs, m*vgs + c, '--', label='Linear Fit')  
 plt.axvline(vth, color='red', linestyle='--',label=f'Vth = {vth:.3f} V')  
 plt.xlabel("VGS (V)") 
-plt.ylabel("√ID") 
+plt.ylabel("ID") 
 plt.title("Threshold Voltage Extraction") 
 plt.grid(True) 
 plt.legend()  
