@@ -11,13 +11,14 @@ n_values = [1, 1.5, 2]
 for n in n_values:
     Id = Is*( np.exp(np.array(Vd) / (n * Vt)) - 1 )
     plt.plot(Vd, Id, label=f"n = {n}")
+    print(f"n = {n}, Id = {Id}")
 
 plt.title("Shockley Diode IV characteristic")
 plt.xlabel(r'Voltage $Vd$ (V)', fontsize=12, labelpad=10)
 plt.ylabel(r'Current $Id$ ', fontsize=12, labelpad=10)
-plt.yscale('log')
+# plt.yscale('log')
 plt.legend(title="Ideality Factor", fontsize=10, loc='upper left')
-plt.savefig("Shockley_DiodeIV.png", dpi=350, bbox_inches='tight')
+plt.savefig("ShockleyDiodeIV.png", dpi=350, bbox_inches='tight')
 plt.grid(True , linestyle='--', alpha=0.6)
 plt.show()
 
