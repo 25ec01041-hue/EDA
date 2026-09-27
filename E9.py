@@ -5,7 +5,7 @@ import pandas as pd
 import matplotlib
 import matplotlib.pyplot as plt
 
-df=pd.read_csv("C:\\Users\\kushw\\AppData\\Local\\Temp\\3453ada6-9ba1-46d2-a837-7bb437fc644e_Electrical Data.zip.Electrical Data.zip\\Electrical Data\\MOSFET_ID_VGS.csv")
+df=pd.read_csv(r"\\wsl.localhost\Ubuntu\home\kushw_sarthak\25EC01041\LAB 2\MOSFET_ID_VGS.csv")
 
 fig,ax = plt.subplots(1, 2, figsize=(11,4.2))
 for v_ds, g in df.groupby('V_DS (V)'):
@@ -24,5 +24,5 @@ for a in ax:
     a.grid(True, linestyle='--', alpha=0.6)
     a.legend(fontsize=9)
 plt.tight_layout()
-plt.savefig('gm_trnasfer.png', dpi=300)
+plt.savefig('gm_transfer.png', dpi=300)
 plt.show()

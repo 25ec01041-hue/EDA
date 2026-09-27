@@ -1,7 +1,7 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 
-df = pd.read_csv("C:\\Users\\kushw\\AppData\\Local\\Temp\\1c85f828-a916-4969-ba54-7e694304e210_Electrical Data.zip.Electrical Data.zip\\Electrical Data\\Diode_IV_Temperature.csv")
+df = pd.read_csv(r"\\wsl.localhost\Ubuntu\home\kushw_sarthak\25EC01041\LAB 2\Diode_IV_Temperature.csv")
 
 for t, group in df.groupby('T (C)'):
     plt.plot(group['V (V)'], group['I (mA)'], marker='o', linewidth=2, label=f'Temperature = {t} °C')

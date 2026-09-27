@@ -2,7 +2,7 @@ import sys
 import pandas as pd 
 import matplotlib.pyplot as plt 
 import numpy as np
-df = pd.read_csv(r"C:\Users\kushw\AppData\Local\Temp\1503b277-198b-4024-987e-f0513af4286e_Electrical Data.zip.Electrical Data.zip\Electrical Data\MOSFET_ID_VDS.csv")
+df = pd.read_csv(r"\\wsl.localhost\Ubuntu\home\kushw_sarthak\25EC01041\LAB 2\MOSFET_ID_VDS.csv")
 
 
 plt.figure(2, figsize=(10, 6)) # a SECOND, separate window

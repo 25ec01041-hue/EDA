@@ -5,7 +5,7 @@ import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt 
 
-df = pd.read_csv(r"C:\Users\kushw\AppData\Local\Temp\41c0129a-9c24-4ebe-88db-c78d5432414a_Electrical Data.zip.Electrical Data.zip\Electrical Data\MOSFET_ID_VGS.csv")
+df = pd.read_csv(r"\\wsl.localhost\Ubuntu\home\kushw_sarthak\25EC01041\LAB 2\MOSFET_ID_VGS.csv")
 max_vds = df["V_DS (V)"].max()
 data = df[df["V_DS (V)"] == max_vds]  
 data = data.sort_values("V_GS (V)")  
